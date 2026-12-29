@@ -1,0 +1,20 @@
+# 1. Theme Activation (Choose Gem or Remote Theme)
+# Use remote_theme if hosting directly on GitHub Pages
+# remote_theme: "mmistakes/minimal-mistakes@4.28.0"
+
+title: "Bienvenue sur le site de Vinny1111"
+description: "Ici on discute de différents sujets philosophiques, politiques et économiques"
+show_downloads: false
+is_project_page: false
+theme: jekyll-theme-modernist # Uncomment instead if using local Ruby Gem
+
+# 2. Appearance Skin
+# Options: "default", "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
+# minimal_mistakes_skin: "default"
+
+github:
+  is_project_page: false
+
+kramdown:
+  toc_levels: 1..4
+
