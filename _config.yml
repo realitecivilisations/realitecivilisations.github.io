@@ -39,20 +39,10 @@ theme_config:
     title_blog: Blog
     title_old_projects: Old Projects
 
-soopr:
-  publish_token: "" # sign up at https://www.soopr.co to get your publish token and personalize share and reaction options
-
 highlighter: rouge
 
 sass:
   style: :compressed
-
-plugins:
-  - jekyll-feed
-  - jekyll-sitemap
-  - jekyll-soopr-seo-tag
-  - jekyll-markdown-output
-  - jekyll-llms-output
 
 # Emit a clean .md sibling for each post (e.g. /foo -> /foo.md) so AI agents
 # can fetch source Markdown instead of parsing HTML. Set enabled: false to disable.
