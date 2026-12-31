@@ -1,7 +1,6 @@
 ---
 ---
 /*@import "{{ site.theme }}";*/
-@import "rouge-base16-dark";
 @import url('https://fonts.googleapis.com/css?family=Lato:300italic,700italic,300,700');
 
 /* Hides the 'View on GitHub', 'Download .zip', and 'Download .tar.gz' buttons */
@@ -24,10 +23,11 @@ body {
   font:14px, "Helvetica Neue", Helvetica, Arial, sans-serif;
   color:#555;
   font-weight:300;
-  background:url('../images/checker.png') fixed;
+ /* background:url('../images/checker.png') fixed;*/
   min-height: calc(100% - 100px);
 }
 
+/* Utilisé dans le default.html pour la largeur de la bande titre. Width est utilisé, à nettoyer pour le reste */
 .wrapper {
   width:90%;
   margin:0 auto;
@@ -55,6 +55,7 @@ strong {
   font-weight:700;
 }
 
+/* Ce Header est utilisé */
 header {
   border-radius: 8px 8px 0 0;
   background:#C6EAFA;
@@ -63,15 +64,15 @@ header {
   padding:15px 20px;
   border-bottom:1px solid #B2D2E1;
 
-  h1 {
-    margin:0;
-    margin-top: 15px;
-    padding:0;
-    font-size:24px;
-    line-height:1.2;
-    color:#069;
-    text-shadow:rgba(#fff, 0.9) 0 1px 0;
-  }
+h1 {
+  margin:0;
+  margin-top: 15px;
+  padding:0;
+  font-size:24px;
+  line-height:1.2;
+  color:#069;
+  text-shadow:rgba(#fff, 0.9) 0 1px 0;
+}
 
   &.without-description h1 {
     margin:10px 0;
